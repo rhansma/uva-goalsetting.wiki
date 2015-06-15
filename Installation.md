@@ -40,5 +40,5 @@ Grunt is for building the application and serving it during development. This pa
 # Configure firewall
 After installation of the software above the firewall must be set up to accept connections from port 3000/tcp, 80/tcp and 443/tcp. Port 80/tcp must be redirected to port 3000/tcp, this is where the application is running on. How this should be configured depends on the used firewall, I've listed some guides below.
 
-Iptables (http://www.systutorials.com/816/port-forwarding-using-iptables/)
-Firewall-D (http://www.certdepot.net/rhel7-get-started-firewalld/)
+* Iptables (http://www.systutorials.com/816/port-forwarding-using-iptables/)
+* Firewall-D (http://www.certdepot.net/rhel7-get-started-firewalld/)
