@@ -33,9 +33,14 @@ Pm2 is used to start the app with and keep it running after closing the SSH-sess
     npm install -g pm2
 
 ## Grunt
-Grunt is for building the application and serving it during development. This packages can also be installed using NPM. 
+Grunt is for building the application and serving it during development. This package can also be installed using NPM. 
 
     npm install -g grunt-cli
+
+## Bower
+Bower is for managing and installing the used packages. This package can also be installed using NPM. 
+
+    npm install -g bower
 
 # Configure firewall
 After installation of the software above the firewall must be set up to accept connections from port 3000/tcp, 80/tcp and 443/tcp. Port 80/tcp must be redirected to port 3000/tcp, this is where the application is running on. How this should be configured depends on the used firewall, I've listed some guides below.
