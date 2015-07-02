@@ -15,7 +15,9 @@ The MongoDB is fairly straightforward and perfectly explained at the website of 
     enabled=1
 
 ## NodeJS
-NodeJS must be built from source, below is a full guide. For more information please check out: https://www.digitalocean.com/community/tutorials/how-to-install-and-run-a-node-js-app-on-centos-6-4-64bit
+NodeJS must be built from source, below is a full guide. For more information please check out: https://www.digitalocean.com/community/tutorials/how-to-install-and-run-a-node-js-app-on-centos-6-4-64bit.
+
+Note: On Ubuntu the package is also available by using the package manager, but be careful that package is outdated. A very old version of nodejs will be installed, which will result in errors when installing the packages below.
 
     yum -y update
     yum -y groupinstall "Development Tools"
