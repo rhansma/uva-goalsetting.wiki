@@ -8,6 +8,7 @@ There are several possibilities to enlarge the number of features of the app or 
 ## Multi language
 The app is now fully in English, but is rather straightforward to translate the app in to Dutch for example. Doing this requires two steps, one is translating the front-end elements, and second is translating the back-end messages. Fortunately most of the messages are produced by the front-end so most of the work will be done there.
 
+**Front-end**
 For Angular to be able to translated a plugin must be installed, namely [angular-translate](https://angular-translate.github.io/), this plugin is really easy to use and therefore ideal for a small app like this. When using this plugin on bigger apps one must organize the translations really well, else it can become somewhat messy.
 
 [The guide provided by the creators of the plugin](https://angular-translate.github.io/docs/#/guide) is in my opinion clear enough to get started, but I will give a short explanation below how it must be implemented in this specific app. 
@@ -29,6 +30,8 @@ After successful configuration of the translate-service, it can be used in the a
 
     $scope.translatedText = $translate('SOME_TEXT');
 
+**Back-end**
+https://github.com/jeresig/i18n-node-2
 
 ## Add statistics to the Dashboard
 
