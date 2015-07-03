@@ -29,10 +29,13 @@ Note: On Ubuntu the package is also available by using the package manager, but 
     make
     make install
 
-## PM2
-Pm2 is used to start the app with and keep it running after closing the SSH-session. It can be installed with NPM which comes with NodeJS.
+## Forever
+Forever is used to start the app with and keep it running after closing the SSH-session. It can be installed with NPM which comes with NodeJS.
 
-    npm install -g pm2
+Note: I've found some issues when using an alternative to Forever (namely PM2), this program was introducing random 500 errors because of irretrievable sessions. 
+    npm install -g forever
+
+
 
 ## Grunt
 Grunt is for building the application and serving it during development. This package can also be installed using NPM. 
