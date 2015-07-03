@@ -1,6 +1,6 @@
 #First time usage
-* Setup initial user
-* Environment variables
+* [Setup initial user](https://github.com/rhansma/uva-goalsetting/wiki/Application-initialization#setup-initial-user)
+* [Environment variables](https://github.com/rhansma/uva-goalsetting/wiki/Application-initialization#environment-variables)
 
 ## Setup initial user
 To use the app for the first time it is necessary to initialize the app with a default admin user, so this user can be used to make other people admin. This can be done using the provided script setup.js, see below for an example.
