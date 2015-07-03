@@ -44,6 +44,7 @@ The dashboard is prepared for adding more statistics. A tab structure is created
 The code snippet above shows a simple structure to add a new tab. Keep in mind to change the _statistics_ keyword with the desired name of the tab.
 
 After adding a tab the code below must be added to create a body for the tab.
+
     <div class="row" ng-if="activeTab === 'statistics'" data-ng-init="getStatistics()">
         <-- Tab content here -->
     </div>
