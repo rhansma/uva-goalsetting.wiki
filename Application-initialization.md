@@ -18,7 +18,11 @@ The above commands will first set the used environment to production, else the d
 When using the provided credentials the user has admin rights and one is able to create other users and assign admin rights to other users.
 
 ## Environment variables
-There are a number of environment variables available for configuration of the LRS and the mail server.
+There are a number of environment variables available for configuration of the LRS and the mail server. Environment can be set by using the following command:
+
+    export ENV_VARIABLE_NAME=ENV_VARIABLE_VALUE
+
+Below are the required settings.
 
 **Required settings**
 
@@ -31,6 +35,8 @@ There are a number of environment variables available for configuration of the L
     MAIL_PASSWORD: mail_server_password
     MAIL_FROM: mail_from_address
     APP_URL: url_of_the_application
+
+Below are some optional settings, with their default values. Setting them will override the default value.
 
 **Optional settings**
 
