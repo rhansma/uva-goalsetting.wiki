@@ -32,7 +32,7 @@ There are a number of environment variables available for configuration of the L
     MAIL_FROM: mail_from_address
     APP_URL: url_of_the_application
 
-** Optional settings **
+**Optional settings**
 
     REMINDER_TIME: 96 || reminder_time_before_expiry // in hours
     TINCAN_CREATED: 'http://adlnet.gov/expapi/verbs/created' || valid_tincan_url
