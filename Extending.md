@@ -1,4 +1,4 @@
-# Customize the app
+# Extending the app
 
 There are several possibilities to enlarge the number of features of the app or to customize the some features. Below are some examples.
 
