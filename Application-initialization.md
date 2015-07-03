@@ -18,3 +18,29 @@ The above commands will first set the used environment to production, else the d
 When using the provided credentials the user has admin rights and one is able to create other users and assign admin rights to other users.
 
 ## Environment variables
+There are a number of environment variables available for configuration of the LRS and the mail server.
+
+**Required settings**
+
+    LRS_ENDPOINT: url_to_lrs
+    LRS_USERNAME: username_for_lrs_access
+    LRS_PASSWORD: password_for_lrs_access
+    MAIL_HOST: mail_server
+    MAIL_PORT: mail_server_port
+    MAIL_USERNAME: mail_server_username
+    MAIL_PASSWORD: mail_server_password
+    MAIL_FROM: mail_from_address
+    APP_URL: url_of_the_application
+
+** Optional settings **
+
+    REMINDER_TIME: 96 || reminder_time_before_expiry // in hours
+    TINCAN_CREATED: 'http://adlnet.gov/expapi/verbs/created' || valid_tincan_url
+    TINCAN_COMMITTED: 'http://activitystrea.ms/schema/1.0/accept' || valid_tincan_url
+    TINCAN_COMPLETED: 'http://activitystrea.ms/schema/1.0/complete' || valid_tincan_url
+    TINCAN_ABORTED: 'http://activitystrea.ms/schema/1.0/cancel' || valid_tincan_url
+    TINCAN_UPDATED: 'http://activitystrea.ms/schema/1.0/update' || valid_tincan_url
+    TINCAN_LOGIN: 'https://brindlewaye.com/xAPITerms/verbs/loggedin/' || valid_tincan_url
+    TINCAN_VIEW: 'http://id.tincanapi.com/verb/viewed' || valid_tincan_url
+    TINCAN_APPROVED: 'http://activitystrea.ms/schema/1.0/approve' || valid_tincan_url
+    TINCAN_RATING: 'http://id.tincanapi.com/verb/rated' || valid_tincan_url
