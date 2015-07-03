@@ -7,8 +7,8 @@ After installation of the required software the app can simply be started with t
 
     //Start normal production environment
     export NODE_ENV=production
-    pm2 start server.js
+    forever start server.js
 
     // Start secure environment
     export NODE_ENV=secure
-    pm2 start server.js -f
+    forever start server.js
