@@ -3,7 +3,7 @@
 There are several possibilities to enlarge the number of features of the app or to customize the some features. Below are some examples.
 
 * [Multi language](https://github.com/rhansma/uva-goalsetting/wiki/Customization#multi-language)
-* [Add statistics](https://github.com/rhansma/uva-goalsetting/wiki/Customization#add-statistics)
+* [Add statistics](https://github.com/rhansma/uva-goalsetting/wiki/Customization#add-statistics-to-the-dashboard)
 
 ## Multi language
 The app is now fully in English, but is rather straightforward to translate the app in to Dutch for example. Doing this requires two steps, one is translating the front-end elements, and second is translating the back-end messages. Fortunately most of the messages are produced by the front-end so most of the work will be done there.
