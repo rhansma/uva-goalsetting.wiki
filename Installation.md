@@ -1,9 +1,11 @@
 # Prepare server
 The server must be prepared to run the app. The installed software is listed below:
-* MongoDB 3.0
-* NodeJS 0.12.4
-* PM2
-* Grunt
+* [MongoDB 3.0](https://github.com/rhansma/uva-goalsetting/wiki/Installation#mongodb)
+* [NodeJS 0.12.4](https://github.com/rhansma/uva-goalsetting/wiki/Installation#nodejs)
+* [Forever](https://github.com/rhansma/uva-goalsetting/wiki/Installation#forever)
+* [Grunt](https://github.com/rhansma/uva-goalsetting/wiki/Installation#grunt)
+* [Bower](https://github.com/rhansma/uva-goalsetting/wiki/Installation#bower)
+* [Configure firewall](https://github.com/rhansma/uva-goalsetting/wiki/Installation#configure-firewall)
 
 ## MongoDB
 The MongoDB is fairly straightforward and perfectly explained at the website of MongoDB itself (http://docs.mongodb.org/manual/installation/). In short the installation consists of adding the MongoDB repo and running `sudo [yum/apt-get] install mongodb-org`. Below is an example repo-file for CentOS.
