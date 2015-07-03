@@ -30,5 +30,35 @@ After successful configuration of the translate-service, it can be used in the a
     $scope.translatedText = $translate('SOME_TEXT');
 
 
-## Add statistics
+## Add statistics to the Dashboard
 
+The dashboard is prepared for adding more statistics. A tab structure is created so statistics can easily be added to an other tab. 
+
+    <ul class="tabs">
+        <li class="tab-title" ng-class="{active: activeTab === 'statistics'}">
+            <a ng-click="openTab('statistics');">Statistics</a>
+        </li>
+        <!-- Add new tabs here -->
+    </ul>
+
+The code snippet above shows a simple structure to add a new tab. Keep in mind to change the _statistics_ keyword with the desired name of the tab.
+
+After adding a tab the code below must be added to create a body for the tab.
+    <div class="row" ng-if="activeTab === 'statistics'" data-ng-init="getStatistics()">
+        <-- Tab content here -->
+    </div>
+
+Again keep in mind to replace the _statistics_ keyword and also replace the initialization function _getStatistics()_. Now it is possible to create more charts, the library used for creation of the charts is [Angular Chart](http://jtblin.github.io/angular-chart.js/). Below is a simple example from the docs of Angular Chart.
+
+    angular.module("app", ["chart.js"]).controller("LineCtrl", function ($scope) {
+
+      $scope.labels = ["January", "February", "March", "April", "May", "June", "July"];
+      $scope.series = ['Series A', 'Series B'];
+      $scope.data = [
+        [65, 59, 80, 81, 56, 55, 40],
+        [28, 48, 40, 19, 86, 27, 90]
+      ];
+      $scope.onClick = function (points, evt) {
+        console.log(points, evt);
+      };
+    });
